@@ -1,0 +1,16 @@
+HO TENUTO IL TUO PROGETTO ORIGINALE E HO AGGIUNTO SOLO SEO/ICONE.
+
+File aggiunti in public/:
+- robots.txt
+- sitemap.xml
+- favicon.ico
+- site.webmanifest
+- assets/favicon-32x32.png
+- assets/apple-touch-icon.png
+- assets/icon-512.png
+- assets/social-preview.png
+
+File modificato:
+- index.html SOLO nella sezione <head> per meta description, favicon, Open Graph, Twitter card, canonical.
+
+Non ho toccato src/App.tsx, src/styles.css, src/main.tsx, package.json, vite.config.ts, tsconfig.json.
